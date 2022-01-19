@@ -17,9 +17,20 @@ Messages importants à mettre en avant :
 - Client celui qui paye et s'abonne à la plateforme 
 
 ## Principes fonctionnalités
-## Principales fonctionnalités
+- Créer un compte : seulement les clients (entrepreneurs)
+- S'authentifier
+- Consulter les offres d'emploi : visiteurs
+- Consulter les informations sur l'entreprise : visiteurs
+- Consulter les informations sur les tarifs (pricing)
+- Créer un compte administrateur : administrateur
+
 ## Cas d'utilisation
+Diagramme UML à produire
+
 ## Zoning
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir
+Représentation graphique de l'ensemble des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre.
+
 ## Wireframes
 ## Site map
 ## Charte graphique
