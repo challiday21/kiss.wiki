@@ -28,7 +28,10 @@ Messages importants à mettre en avant :
 Diagramme UML à produire
 
 ## Zoning
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir
+
 ## Wireframes
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir
 
 ## Site map
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir
