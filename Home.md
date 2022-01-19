@@ -28,9 +28,15 @@ Messages importants à mettre en avant :
 Diagramme UML à produire
 
 ## Zoning
+## Wireframes
+
+## Site map
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir
 Représentation graphique de l'ensemble des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre.
+Autres représentations du site map ! fichier XML, plan du site 
 
-## Wireframes
-## Site map
 ## Charte graphique
+- Typographie : choix des polices avec leurs variantes (italiques, gras, +/-gras)
+- Codes couleurs : ne pas choisir trop de couleur, et en rapport avec le public
+- Contraste, accessibilité (réfléchir bien)
+- Iconographie : icones, images (Creative Commons, libres de droits) => il faut vérifier les droits de reproduire un image => Licences ... Commons => Wikimedia Commons
