@@ -39,4 +39,4 @@ Autres représentations du site map ! fichier XML, plan du site
 - Typographie : choix des polices avec leurs variantes (italiques, gras, +/-gras)
 - Codes couleurs : ne pas choisir trop de couleur, et en rapport avec le public
 - Contraste, accessibilité (réfléchir bien)
-- Iconographie : icones, images (Creative Commons, libres de droits) => il faut vérifier les droits de reproduire un image => Licences ... Commons => Wikimedia Commons => commons.wikimedia.org
+- Iconographie : icones, images (Creative Commons, libres de droits) => il faut vérifier les droits de reproduire un image => Licences Creatives Commons https://fr.wikipedia.org/wiki/Licence_Creative_Commons => https://en.wikipedia.org/wiki/Creative_Commons_license => Wikimedia Commons => commons.wikimedia.org
